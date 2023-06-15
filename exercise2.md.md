@@ -1,6 +1,6 @@
 # 請尋找旅行推銷員問題的一個好的解
 * [參考網站](https://medium.com/hunter-cheng/python-%E6%A8%A1%E6%93%AC%E9%80%80%E7%81%AB%E6%BC%94%E7%AE%97%E6%B3%95-simulated-annealing-sa-%E6%B1%82%E8%A7%A3%E6%97%85%E8%A1%8C%E6%8E%A8%E9%8A%B7%E5%93%A1%E5%95%8F%E9%A1%8C-traveling-salesman-problem-tsp-9971c9dc23f6)
-## 不適原創，code來自上面的參考網站
+## 不是原創，code來自上面的參考網站
 ```
 import numpy as np 
 from sklearn.metrics.pairwise import euclidean_distances
